@@ -1,2 +1,28 @@
 # automated_file_organizer
-- Developed a Python-based Automated File Organizer using os and shutil. - Categorized files into Images, Documents, Audios, Videos, and Installers based on extensions. - Automatically created folders and moved files. - Handled duplicate filenames to prevent overwriting existing data.
+
+# Automated File Organizer & Directory Sorter
+
+## Description
+A Python automation project that organizes files into categorized folders based on their extensions.
+
+## Features
+- Automatically scans a selected directory.
+- Categorizes Images, Documents, Audios, Videos and Installers.
+- Creates folders automatically.
+- Moves files using Python's os and shutil modules.
+- Handles duplicate filenames without overwriting existing files.
+
+## Technologies Used
+- Python
+- os module
+- shutil module
+
+## How to Run
+1. Install Python.
+2. Download or clone this repository.
+3. Open the project folder in VS Code.
+4. Run:
+
+python automated_files.py
+
+5. Enter the directory path when prompted.
